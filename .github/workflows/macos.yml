@@ -1,4 +1,4 @@
-name: CI on Perl 5.{42,40,38} on macOS
+name: CI on Perl 5.{44,42,40} on macOS
 
 on:
   workflow_dispatch:
@@ -9,9 +9,10 @@ jobs:
   build:
     runs-on: ${{ matrix.os }}
     strategy:
+      max-parallel: 1
       matrix:
         os: ['macos-latest']
-        perl: [ '5.42', '5.40', '5.38' ]
+        perl: [ '5.44', '5.42', '5.40' ]
     name: Perl ${{ matrix.perl }} on ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4

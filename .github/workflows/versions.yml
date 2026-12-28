@@ -1,9 +1,7 @@
-name: CI on Perl 5.8-36 on Linux
+name: CI on Perl 5.8-38 on Linux
 
 on:
   workflow_dispatch:
-  push:
-    tags: [ '*.*' ]
 
 jobs:
   build:
@@ -13,6 +11,7 @@ jobs:
         os:
           - 'ubuntu-latest'
         perl:
+          - "5.38"
           - "5.36"
           - "5.34"
           - "5.32"
