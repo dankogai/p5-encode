@@ -1,5 +1,5 @@
 [![CI on Perl 5.{44,42,40} on Linux](https://github.com/dankogai/p5-encode/actions/workflows/linux.yml/badge.svg)](https://github.com/dankogai/p5-encode/actions/workflows/linux.yml)
-[![CI on Perl 5.{44,42,40} on macOS](https://github.com/dankogai/p5-encode/actions/workflows/macos.yml/badge.svg)](https://github.com/dankogai/p5-encode/actions/workflows/macos.yml)
+[![CI on Perl 5.44 on macOS](https://github.com/dankogai/p5-encode/actions/workflows/macos.yml/badge.svg)](https://github.com/dankogai/p5-encode/actions/workflows/macos.yml)
 
 ## NAME
 
