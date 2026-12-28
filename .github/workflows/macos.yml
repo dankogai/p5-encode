@@ -1,18 +1,16 @@
-name: CI on Perl 5.{42,40,38} on {Linux,macOS}
+name: CI on Perl 5.{42,40,38} on macOS
 
 on:
   workflow_dispatch:
   push:
     tags: [ '*.*' ]
-  pull_request:
-    branches: [ main ]
 
 jobs:
   build:
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
-        os: ['ubuntu-latest', 'macos-latest']
+        os: ['macos-latest']
         perl: [ '5.42', '5.40', '5.38' ]
     name: Perl ${{ matrix.perl }} on ${{ matrix.os }}
     steps:
