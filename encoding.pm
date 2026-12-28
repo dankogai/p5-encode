@@ -83,16 +83,16 @@ sub _get_locale_encoding {
             # (the Estonian database at http://www.eki.ee/letter/
             # would be excellent!) --jhi
             if (lc($locale_encoding) eq 'euc') {
-                if ( $country_language =~ /^ja_JP|japan(?:ese)?$/i ) {
+                if ( $country_language =~ /^(?:ja_JP|japan(?:ese)?)$/i ) {
                     $locale_encoding = 'euc-jp';
                 }
-                elsif ( $country_language =~ /^ko_KR|korean?$/i ) {
+                elsif ( $country_language =~ /^(?:ko_KR|korean?)$/i ) {
                     $locale_encoding = 'euc-kr';
                 }
-                elsif ( $country_language =~ /^zh_CN|chin(?:a|ese)$/i ) {
+                elsif ( $country_language =~ /^(?:zh_CN|chin(?:a|ese))$/i ) {
                     $locale_encoding = 'euc-cn';
                 }
-                elsif ( $country_language =~ /^zh_TW|taiwan(?:ese)?$/i ) {
+                elsif ( $country_language =~ /^(?:zh_TW|taiwan(?:ese)?)$/i ) {
                     $locale_encoding = 'euc-tw';
                 }
                 else {
