@@ -17,6 +17,7 @@ pm_to_blib
 /META.yml
 /META.json
 /MANIFEST.bak
+/Encode-*.tar.gz
 
 # Compiler output
 *.o
