@@ -1,8 +1,8 @@
 # Revision history for Perl extension Encode.
 #
-# $Id: Changes,v 3.26 2026/12/29 11:36:30 dankogai Exp dankogai $
+# $Id: Changes,v 3.26 2026/12/29 11:38:44 dankogai Exp dankogai $
 #
-$Revision: 3.26 $ $Date: 2026/12/29 11:36:30 $
+$Revision: 3.26 $ $Date: 2026/12/29 11:38:44 $
 ! encoding.pm t/encoding-locale.t
   Pulled: encoding.pm: anchor both ends of the EUC locale names
   https://github.com/dankogai/p5-encode/pull/190

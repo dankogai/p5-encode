@@ -1,5 +1,5 @@
 #
-# $Id: Encode.pm,v 3.25 2026/10/26 01:42:18 dankogai Exp $
+# $Id: Encode.pm,v 3.26 2026/12/29 11:38:44 dankogai Exp $
 #
 package Encode;
 use strict;
@@ -7,7 +7,7 @@ use warnings;
 use constant DEBUG => !!$ENV{PERL_ENCODE_DEBUG};
 our $VERSION;
 BEGIN {
-    $VERSION = '3.25';
+    $VERSION = '3.26';
     require XSLoader;
     XSLoader::load( __PACKAGE__, $VERSION );
 }
