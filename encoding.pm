@@ -1,6 +1,6 @@
-# $Id: encoding.pm,v 3.01 2026/10/26 01:42:18 dankogai Exp $
+# $Id: encoding.pm,v 3.02 2026/12/29 11:36:30 dankogai Exp $
 package encoding;
-our $VERSION = '3.01';
+our $VERSION = '3.02';
 
 use Encode;
 use strict;
